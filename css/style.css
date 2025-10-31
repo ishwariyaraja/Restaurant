@@ -1,0 +1,452 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-transform: capitalize;
+}
+header{
+    background: url("../img/sild.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+    height: 100vh;
+    position: sticky;
+   
+}
+header{
+  mask: conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) 50%/60px 100%
+}
+
+.navbars{
+    background-color: rgba(0, 0, 0, 0.598);
+    width: 100%;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.logo{
+    width: 100px;
+    height: 100px;
+    background-color: black;
+    border-radius:0 0 37px 37px ;
+}
+.logo img{
+    width: 100%;
+    height: 100%;
+}
+.navbars ul{
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    padding: 0 20px;
+}
+.navbars ul li a{
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: bold;
+  color: white;
+}
+.main{
+  
+    padding-top: 200px;
+    margin-left:300px ;
+    max-width: 700px;
+   
+}
+.hedone h1{
+    font-size: 80px;
+    font-weight: bolder;
+    background-color: red;
+    text-align: center;
+    color: white;
+    letter-spacing: 10px;
+}
+.head2 h2{
+    font-size: 40px;
+    color: red;
+    background-color: white;
+    text-align: center;
+    margin: 20px 0;
+   letter-spacing: 5px;
+}
+.smallcontain{
+   margin: 30px;
+}
+.para{
+    text-align: center;
+    padding: 20px;
+}
+.para h1{
+    color: gray;
+    font-size: 30px;
+    padding: 10px;
+}
+.para h3{
+    color:rgba(0, 0, 0, 0.68) ;
+    font-size: 20px;
+}
+.thems{
+    margin:20px 0 50px 0;
+    display:flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-evenly;
+}
+/* .thems{
+    mask: conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) 50%/60px 100%
+
+} */
+.foodimg{
+    width: 150px;
+    height: 150px;
+    margin: 0 auto;
+}
+.foodimg img{
+    width: 100%;
+    height: 100%;
+    padding: 20px;
+
+}
+.them1{
+    max-width: 300px;
+    text-align: center;
+    color: rgb(9, 9, 9);
+
+}
+.them1 h3{
+    padding: 10px;
+}
+.them1 p{
+    padding: 10px;
+    color: #767373;
+}
+/* 3 */
+.container3{
+    background: url("../img/3sild.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+    height: 70vh;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+}
+.container3{
+  mask: repeating-conic-gradient(from 135deg at 50% 10px,#0000 0,#000 1deg 89deg,#0000 90deg 180deg) 50% -10px/20px;
+  padding: 100px;
+  
+}
+.three{
+    max-width: 300px;
+    text-align: center;
+}
+
+.coustemers{
+    width: 150px;
+    height: 150px;
+    margin: 0 auto;
+
+}
+.coustemers img{
+    width: 100%;
+    height: 100%;
+    transition:0.1s ease-in ;
+
+}
+
+.coustemers:hover{
+    background-color: white;
+    border-radius: 50%;
+    transition:0.1s ease-in ;
+
+}
+.caption3 h1{
+    color: white;
+    padding: 10px;
+    font-size: 25px;
+}
+.caption3 p{
+    color: white;
+    font-size: 20px;
+}
+.line{
+    width: 100px;
+    border: 3px solid ;
+    border-color: red;
+    margin: 0 auto;
+}
+/* 5 */
+.container-5{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  padding: 30px;
+  margin: 50px 0;
+
+}
+.photos{
+    max-width:300px ;
+    text-align: center;
+}
+.listimg{
+    width: 230px;
+    height: 90px;
+  margin: 0 auto; 
+  border: 5px solid rgba(203, 196, 196, 0.616);
+}
+.listimg:hover{
+  border: 5px solid rgba(81, 79, 79, 0.546);
+
+}
+.listimg img{
+    width: 100%;
+    height: 100%;
+}
+.listhed h2{
+   color: red;
+   font-size: 25px;
+   padding: 10px;
+}
+.list-iteam ul li{
+list-style: none;
+
+}
+.listone{
+  list-style: none;
+  padding: 10px;
+  margin: 20px;
+  width: 400px;
+}
+.listone li{
+  display: flex;
+  gap: 20px;
+  padding: 5px 0;
+
+}
+.listone li span{
+  display: inline-block;
+
+}
+.seven-container{
+    background: url("../img/parallax1.jpg");
+    background-repeat: no-repeat;
+    background-size: cover; 
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: space-around;
+    flex-direction: row;
+    padding-top: 100px;
+    mask: repeating-conic-gradient(from 135deg at 50% 10px,#0000 0,#000 1deg 89deg,#0000 90deg 180deg) 50% -10px/20px;
+}
+.seven1{
+    margin:30px;
+}
+.seven2{
+    margin: 30px;
+}
+.flex-card{
+    /* border: 1px solid white; */
+    display: flex;
+    flex-direction: row;
+    gap: 15PX;
+    /* padding: 20px; */
+    max-width: 500px;
+    height: auto;
+    /* margin: 30px; */
+}
+.felximg{
+    width: 400px;
+    height: 100px;
+    border: 1px solid red;
+    text-align: center;
+    margin-top: 30px;
+    border: 5px solid rgba(245, 245, 245, 0.986);
+    border-radius: 3px;
+    position: relative;
+    
+}
+.felximg img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.flex-hed{
+    max-width: 270px; 
+    height: 200px;
+    margin-top: 20px;
+
+} 
+.flex-hed p{
+    font-size: 15px;
+}
+.flex-hed h2,p,a{
+    margin: 10px;
+    color: rgb(242, 234, 234);
+    font-size: 18px;
+    text-decoration: none;
+}
+.flex-anger{
+      margin-top: 15px;
+}
+.flex-anger a{
+  background-color: rgba(255, 0, 0, 0.61);
+  padding: 5px 15px;
+  border-radius: 3px;
+  text-decoration: none;
+  color: white
+}
+span{
+    position: absolute; 
+    z-index: 1; 
+    left: -19px;
+    top: -20px;
+    background-color: red;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    padding-top: 10px;
+    text-align: center;
+    border: 5px solid white;
+}
+.containers {
+  background-color: #f9f9f9;
+  color: #333;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  max-width: 1100px;
+  margin: 60px auto;
+  padding: 20px;
+  gap: 40px;
+}
+
+
+.form-container {
+  flex: 2;
+}
+
+.form-container h2 {
+  font-size: 18px;
+  margin-bottom: 20px;
+  color: #2b2b2b;
+}
+
+.reservation-form .form-row {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.reservation-form input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.3s ease;
+}
+
+.reservation-form input:focus {
+  border-color: #b33a3a;
+}
+
+
+.note {
+  font-size: 14px;
+  color: #555;
+  margin-top: 10px;
+  margin-bottom: 20px;
+  line-height: 1.5;
+}
+
+.reserve-btn {
+  background-color: #b33a3a;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.reserve-btn:hover {
+  background-color: #8f2f2f;
+}
+
+
+.info-container {
+  flex: 1;
+}
+
+.info-block {
+  margin-bottom: 25px;
+}
+
+.info-block h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+  color: #222;
+}
+
+.info-block p {
+  line-height: 1.6;
+  margin-bottom: 8px;
+  font-size: 15px;
+  color: #000;
+}
+
+a {
+  color: #0077cc;
+  text-decoration: none;
+}
+/* 
+a:hover {
+  text-decoration: underline;
+} */
+
+.footer {
+  background-color: #e50914; 
+  color: #fff;
+  padding: 20px 50px;
+  mask: repeating-conic-gradient(from 135deg at 50% 10px,#0000 0,#000 1deg 89deg,#0000 90deg 180deg) 50% -10px/20px;
+
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  height: 200px;
+}
+
+.footer-left p {
+  margin: 5px 0;
+  font-size: 15px;
+}
+
+.footer-left a {
+  color: #fff;
+  text-decoration: underline;
+  font-weight: bold;
+}
+
+.footer-right a {
+  color: #fff;
+  font-size: 22px;
+  margin-left: 15px;
+  transition: transform 0.3s, color 0.3s;
+}
+
+.footer-right a:hover {
+  color: #000;
+  transform: scale(1.2);
+}
+
+
+
+
